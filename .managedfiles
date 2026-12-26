@@ -3,6 +3,8 @@
 managed_files:
     - path: .clip4llm
       management: file
+    - path: .github/dependabot.yml
+      management: file
     - path: .github/workflows/chromadb-repo-indexer.yml
       management: file
     - path: .github/workflows/osv-scanner-full.yml
